@@ -33,4 +33,4 @@ Aprendiendo lo que toca en el ciclo y empezando a organizar mis repositorios, as
 
 ### Contacto
 
-* **Correo:** `turbitoomatfer@gmail.com`[cite: 1, 2]
+* **Correo:** `turbitoomatfer@gmail.com`
